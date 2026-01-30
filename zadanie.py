@@ -1,5 +1,2 @@
-s = int(input())
-if s % 2 == 0:
-    print('четное')
-else:
-    print('нечетное')
+s = input('Введи имя: ')
+print(f"привет, {s}!")
