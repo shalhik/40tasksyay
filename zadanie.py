@@ -1,5 +1,4 @@
-s = input(' ')
-a = int(input(' '))
-
-for i in range(a):
-    print(s)
+s = int(input()) 
+b = int(input())
+c = max(s, b)
+print(c)
