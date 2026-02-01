@@ -1,2 +1,3 @@
-for i in range(5, 0, -1):
-    print(i)
+n = input()
+if n == "суббота" or "воскресенье":
+    print('выходной')
