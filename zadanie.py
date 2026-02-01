@@ -1,5 +1,3 @@
-n = int(input())
-f = 0
-for i in range(1, n):
-    f += i
-print(f)
+for i in range(2, 11):
+    if i % 2 == 0:
+        print(i)
