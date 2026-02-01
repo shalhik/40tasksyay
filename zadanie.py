@@ -1,4 +1,5 @@
 n = int(input())
-b = int(input())
-if n + b > 0:
-    print(n * b)
+
+while n >= 0:
+    print(n)
+    n -= 1
