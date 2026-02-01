@@ -1,3 +1,5 @@
-g = input()
-if "а" or "a" in g:
-    print('найден')
+while True:
+    n = input()
+    if n == "стоп":
+        break
+    
