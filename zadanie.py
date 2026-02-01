@@ -1,3 +1,3 @@
-f = input()
-if f[0] == 'a':
-    print('da')
+f = int(input())
+if f == 7:
+    print('это счастливое число')
