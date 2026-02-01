@@ -1,5 +1,5 @@
-g = int(input())
-if g >= 10 and g <= 20:
-    print('true')
+g = input()
+if len(g) > 5:
+    print("длинное")
 else:
-    print('false')
+    print("короткое")
