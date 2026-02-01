@@ -1,3 +1,3 @@
-n = input()
-if n == "суббота" or "воскресенье":
-    print('выходной')
+n = int(input())
+if n % 3 == 0:
+    print('Да')
