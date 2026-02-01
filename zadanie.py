@@ -1,5 +1,4 @@
 n = int(input())
-
-while n >= 0:
-    print(n)
-    n -= 1
+z = int(input())
+c = (n + z) // 2
+print(c)
