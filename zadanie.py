@@ -1,3 +1,3 @@
-for i in range(2, 11):
-    if i % 2 == 0:
-        print(i)
+g = input()
+if "а" or "a" in g:
+    print('найден')
