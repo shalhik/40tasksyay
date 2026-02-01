@@ -1,2 +1,3 @@
 f = input()
-print(f[0])
+if f[0] == 'a':
+    print('da')
