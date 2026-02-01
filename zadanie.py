@@ -1,2 +1,5 @@
-n = int(input())
-print(f'результат {n * 10}')
+n = input()
+if " " in n:
+    print('pysto')
+else:
+    print("ura")
