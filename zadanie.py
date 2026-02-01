@@ -1,4 +1,5 @@
 n = int(input())
-while n < 100:
-    n *= 2
-    print(n)
+if not n == 0:
+    print("its not zero")
+else:
+    print('itz zero')
